@@ -4,7 +4,7 @@ A proposal to standardize selection behavior, in the service of being able to st
 
 ## Expected difficulty
 
-User agents have differences around how they handle copying text relative to how it is munged for presentation. See http://perfectionkills.com/the-poor-misunderstood-innerText/.
+User agents have differences around how they handle copying text relative to how it is munged for presentation. See http://perfectionkills.com/the-poor-misunderstood-innerText/#diff-with-textContent.
 
 ## Hurdles cleared
 
