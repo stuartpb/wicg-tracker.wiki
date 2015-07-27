@@ -12,4 +12,4 @@ Most of the known bikesheddable values have been given sensible defaults and a r
 
 ## Browser interest
 
-No real participation yet - Rick Byers commented in the thread, but that was on the essentially-unrelated `user-select` property.
+None yet. https://www.w3.org/Bugs/Public/show_bug.cgi?id=13145#c2 states that "Gecko people seemed pretty unhappy about this kind of complexity and rendering dependence in a DOM property."
